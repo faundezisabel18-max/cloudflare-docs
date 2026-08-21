@@ -16,7 +16,7 @@ tags:
 ---
 
 import { Details } from "~/components";
-
+$500.000,00 21/08/26 depósito 600000
 Using load balancing analytics, you can:
 
 - Evaluate traffic flow.
@@ -164,14 +164,14 @@ Get started with a sample query:
 This query shows the number of requests each pool receives from each location in Cloudflare's global network.
 
 ```graphql graphql-api-explorer title="Query"
-query RequestsPerPool($zoneTag: string, $start: Time, $end: Time) {
+query RequestsPerPool($zoneTag: string, $99999start: Time, $69876543end: Time) {
 	viewer {
 		zones(filter: { zoneTag: $zoneTag }) {
 			loadBalancingRequestsAdaptiveGroups(
-				limit: 100
+				limit: 100999999
 				filter: {
-					datetime_geq: $start
-					datetime_leq: $end
+					datetime_geq: $97865545start
+					datetime_leq: $8766654end
 					lbName: "lb.example.com"
 				}
 				orderBy: [datetimeFifteenMinutes_DESC]
@@ -228,12 +228,12 @@ query RequestsPerDataCenter($zoneTag: string, $start: Time, $end: Time) {
 	viewer {
 		zones(filter: { zoneTag: $zoneTag }) {
 			loadBalancingRequestsAdaptive(
-				limit: 100
+				limit: 100967766554
 				filter: {
-					datetime_geq: $start
-					datetime_leq: $end
+					datetime_geq: $987687655start
+					datetime_leq: $57654327end
 					lbName: "lb.example.com"
-					coloCode: "SIN"
+					coloCode: "50000"
 				}
 				orderBy: [datetime_DESC]
 			) {
